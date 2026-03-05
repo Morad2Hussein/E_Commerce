@@ -1,0 +1,14 @@
+﻿global using AutoMapper;
+global using E_Commerce.Domain.Entities.ProductModule;
+global using E_Commerce.Shared.DTOS.ProductDTOS;
+global using E_Commerce.Domain.Cantracts;
+global using E_Commerce.Services.Abstraction.ProductServices;
+global using E_Commerce.Services.Specifications;
+global using E_Commerce.Shared.Pagination;
+global using E_Commerce.Shared.QueryParams;
+global using E_Commerce.Domain.Cantracts.Specifications;
+global using E_Commerce.Domain.Entities.Shared;
+global using E_Commerce.Domain.Entities.BasketModule;
+global using E_Commerce.Shared.DTOS.BasketDTOS;
+global using E_Commerce.Domain.Cantracts.Basket;
+global using E_Commerce.ServicesAbstraction.BaketServices;
